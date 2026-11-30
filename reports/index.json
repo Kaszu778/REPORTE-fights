@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-194728-k6oy",
+      "title": "Esdeath Mx",
+      "commanders": [
+        "Esdeath Mx"
+      ],
+      "guild": {
+        "id": "F9CAA7B5-D440-EF11-BA1F-124BD09C5957",
+        "name": "Malicious Intervention",
+        "tag": "Main"
+      },
+      "dateStart": "2026-11-30T00:47:28.000Z",
+      "dateEnd": "2026-11-30T01:42:51.227Z",
+      "dateLabel": "29/11/2026, 19:47:28 - 29/11/2026, 20:42:51",
+      "url": "https://Kaszu778.github.io/REPORTE-fights/?report=20261129-194728-k6oy",
+      "publishedBy": "Kaszu778",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 51,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 18
+      }
+    },
+    {
       "id": "20261128-195321-ucvd",
       "title": "Esdeath Mx",
       "commanders": [
