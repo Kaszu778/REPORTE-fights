@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261218-211232-ga2r",
+      "title": "Esdeath Muken",
+      "commanders": [
+        "Esdeath Muken"
+      ],
+      "guild": {
+        "id": "FC683288-357E-E711-80D4-E4115BEBA648",
+        "name": "The Ironclaw Dominion",
+        "tag": "Iron"
+      },
+      "dateStart": "2026-12-19T02:12:32.000Z",
+      "dateEnd": "2026-12-19T03:00:08.367Z",
+      "dateLabel": "18/12/2026, 21:12:32 - 18/12/2026, 22:00:08",
+      "url": "https://Kaszu778.github.io/REPORTE-fights/?report=20261218-211232-ga2r",
+      "publishedBy": "Kaszu778",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 54,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 32
+      }
+    },
+    {
       "id": "20261213-192246-masd",
       "title": "Esdeath Muken",
       "commanders": [
