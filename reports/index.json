@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261219-200254-e133",
+      "title": "Esdeath Muken",
+      "commanders": [
+        "Esdeath Muken"
+      ],
+      "guild": {
+        "id": "E474909C-23BC-EF11-8467-122223FBD123",
+        "name": "Dodge Right Sorry",
+        "tag": "LEFT"
+      },
+      "dateStart": "2026-12-20T01:02:54.000Z",
+      "dateEnd": "2026-12-20T01:44:35.456Z",
+      "dateLabel": "19/12/2026, 20:02:54 - 19/12/2026, 20:44:35",
+      "url": "https://Kaszu778.github.io/REPORTE-fights/?report=20261219-200254-e133",
+      "publishedBy": "Kaszu778",
+      "summary": {
+        "borderlandsPct": 0.21212121212121213,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 26,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 6,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 1,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 36
+      }
+    },
+    {
       "id": "20261218-211232-ga2r",
       "title": "Esdeath Muken",
       "commanders": [
