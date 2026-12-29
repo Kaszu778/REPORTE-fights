@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261228-203749-1b6p",
+      "title": "The Derpening",
+      "commanders": [
+        "The Derpening"
+      ],
+      "guild": {
+        "id": "AACDAD18-A8BF-EE11-BA1F-124BD09C5957",
+        "name": "Hold My Whiskey",
+        "tag": "GULP"
+      },
+      "dateStart": "2026-12-29T01:37:49.000Z",
+      "dateEnd": "2026-12-29T02:30:33.581Z",
+      "dateLabel": "28/12/2026, 20:37:49 - 28/12/2026, 21:30:33",
+      "url": "https://Kaszu778.github.io/REPORTE-fights/?report=20261228-203749-1b6p",
+      "publishedBy": "Kaszu778",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 24,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20261227-193908-cdr1",
       "title": "Esdeath Mx",
       "commanders": [
